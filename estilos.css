@@ -576,27 +576,15 @@ main > section.seccion.seccion-activa {
     main > section.seccion.seccion-activa {
         padding: 180px 7% 60px;}
 
-    
-/* TARJETAS DE OBJETIVOS: DOS COLUMNAS */
-.seccion-objetivos .objetivos-tarjetas {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
+    .seccion-objetivos .objetivos-tarjetas,
+    .tarjetas-info,
+    .equipo-grid,
+    .galeria-grid {
+        grid-template-columns: 1fr;}
+
+    .seccion-objetivos .objetivo-tarjeta {
+        min-height: 245px;}
 }
-
-/* Las demás tarjetas siguen en una columna */
-.tarjetas-info,
-.equipo-grid,
-.galeria-grid {
-    grid-template-columns: 1fr;
-}
-
-/* Ajuste de tamaño de las tarjetas */
-.seccion-objetivos .objetivo-tarjeta {
-    min-height: 190px;
-    padding: 18px 12px;
-}
-
-
 
 /* =====================================
    13. ACCESIBILIDAD
@@ -732,14 +720,11 @@ main > section#inicio.seccion-activa {
 
 /* ADAPTACIÓN PARA TABLET Y CELULAR */
 @media (max-width: 900px) {
-    
     .mision-vision {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
-    padding: 25px 3%;
-    margin-top: 35px;
-    }
-
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 35px 5%;
+        margin-top: 55px;}
 
     .mision-vision-textos {
         order: 1;}
@@ -1116,18 +1101,14 @@ main > section#inicio.seccion-activa {
         padding: 65px 5%;
     }
 
-    
     .iniciativas-tarjetas {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: 1fr;
         grid-template-rows: auto;
-        gap: 12px;
     }
 
     .iniciativa-tarjeta {
-        min-height: 190px;
-        padding: 18px 12px;
+        min-height: 200px;
     }
-
 
     .iniciativas-imagen {
         min-height: 320px;
@@ -1184,17 +1165,6 @@ main > section#inicio.seccion-activa {
     box-sizing: border-box;
     background: var(--azul-ecobin);
     color: #38a800;
-}
-/* TÍTULO QUIÉNES SOMOS - VERSIÓN MÓVIL */
-@media (max-width: 600px) {
-    .seccion-nosotros .nosotros-hero h2 {
-        font-size: 34px;
-        text-align: center;
-        line-height: 1.15;
-        width: 100%;
-        margin-left: auto;
-        margin-right: auto;
-    }
 }
 
 /* ENCABEZADO */
@@ -4442,84 +4412,5 @@ main > section {
 
     .contacto-redes {
         gap: 18px;
-    }
-}
-
-/* INTEGRANTES EN DOS COLUMNAS - CELULAR */
-@media (max-width: 600px) {
-    .seccion-nosotros .equipo-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 14px;
-    }
-}
-/* GRAFITO DEBAJO DE LAS CINTAS - CELULAR */
-@media (max-width: 600px) {
-    .mascota-cintas {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        width: 100%;
-        margin: 25px auto 0;
-        position: relative;
-        z-index: 2;
-    }
-
-    .mascota-cintas img {
-        width: 150px;
-        height: auto;
-        object-fit: contain;
-    }
-}
-
-/* SEPARACIÓN ENTRE PODCAST Y GALERÍA EN CELULAR */
-@media (max-width: 600px) {
-    .galeria-ecobin {
-        margin-top: 70px;
-    }
-}
-
-/* TÍTULO GUÍA DE SEPARACIÓN - CELULAR */
-@media (max-width: 600px) {
-    .noticias-intro > h2 {
-        font-size: 32px;
-        text-align: center;
-        line-height: 1.2;
-        width: 100%;
-        margin-left: auto;
-        margin-right: auto;
-        overflow-wrap: break-word;
-    }
-}
-
-/* CAMINO CORRECTO - TRES PASOS EN UNA FILA */
-@media (max-width: 600px) {
-
-    .camino-pasos {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 8px;
-        align-items: start;
-    }
-
-    .camino-flecha {
-        display: none;
-    }
-
-    .camino-paso {
-        min-width: 0;
-        text-align: center;
-    }
-
-    .paso-icono {
-        font-size: 30px;
-    }
-
-    .camino-paso h3 {
-        font-size: 18px;
-    }
-
-    .camino-paso p {
-        font-size: 12px;
-        line-height: 1.3;
     }
 }
